@@ -1,0 +1,16 @@
+[workspace]
+authors = ["michel-lopez-franco <michel.lopez@academicos.udg.mx>"]
+channels = ["conda-forge"]
+name = "Ejemplo_pixi"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+hello = "echo Hello, World"
+
+[dependencies]
+numpy = ">=2.4.2,<3"
+rerun-sdk = ">=0.30.0,<0.31"
+rich = ">=14.3.3,<15"
+
+

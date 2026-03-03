@@ -1,0 +1,19 @@
+
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+.vscode
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp       
+
+.venv
+
